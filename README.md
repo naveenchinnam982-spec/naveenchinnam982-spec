@@ -1,106 +1,145 @@
 
-<!-- Animated Introduction -->
-<h1 align="center">Hey there, I'm Naveen Chinnam 👋</h1>
+<div align="center">
 
-<h3 align="center">
-  AI & Data Science Student | Software Developer | Tech Enthusiast 🚀
-</h3>
+# NAVEEN CHINNAM
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00C2FF&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub+Profile!;Building+Real-World+Projects;Exploring+AI+%26+Machine+Learning;Full+Stack+Web+Developer;Code.+Create.+Innovate." alt="Typing SVG" />
+### AI & Data Science Student | Software Developer
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Building+Innovative+Projects;Exploring+Artificial+Intelligence;Full+Stack+Web+Developer;Turning+Ideas+Into+Reality" />
+
+<p>
+  <img src="https://komarev.com/ghpvc/?username=naveenchinnam982-spec&style=flat-square&color=0EA5E9&label=PROFILE+VIEWS" />
 </p>
 
-<!-- Profile Badges -->
-<p align="center">
-  <a href="https://github.com/naveenchinnam982-spec">
-    <img src="https://img.shields.io/github/followers/naveenchinnam982-spec?label=Followers&style=for-the-badge&color=blue" />
-  </a>
-  <a href="https://github.com/naveenchinnam982-spec?tab=repositories">
-    <img src="https://img.shields.io/github/stars/naveenchinnam982-spec?label=Total%20Stars&style=for-the-badge&color=yellow" />
-  </a>
-  <img src="https://komarev.com/ghpvc/?username=naveenchinnam982-spec&style=for-the-badge&color=brightgreen" />
-</p>
+<a href="https://github.com/naveenchinnam982-spec">
+  <img src="https://img.shields.io/badge/Explore_My_GitHub-18181B?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+&nbsp;
+<a href="https://www.linkedin.com/in/naveen-chinnam-6b6813425">
+  <img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+
+</div>
 
 ---
 
-## 🚀 About Me
+## 👨‍💻 About Me
+
+I'm an aspiring software developer passionate about creating innovative applications and exploring emerging technologies.
 
 - 🎓 AI & Data Science Student
-- 💻 Passionate about Software Development and Web Technologies
-- 🤖 Interested in Artificial Intelligence and Machine Learning
-- 🌱 Currently improving my Full Stack and AI development skills
-- 🔭 Building real-world projects and innovative applications
-- 🎯 Goal: Become a skilled Software Developer and AI Engineer
-- ⚡ Love learning, creating, and exploring new technologies
+- 💻 Software and Full Stack Developer
+- 🤖 Interested in AI and Machine Learning
+- 🌐 Building modern web applications
+- 🚀 Developing practical real-world projects
+- 🌱 Always learning and improving my skills
 
 ---
 
-## 🛠️ Tech Stack & Skills
+## 🛠️ Technical Skills
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,java,c,html,css,js,react,nodejs,tailwind,firebase,git,github,vscode&perline=7" />
-</p>
+<div align="center">
 
----
+**Programming Languages**
 
-## 📌 Featured Projects
+<img src="https://skillicons.dev/icons?i=python,java,c,js" />
 
-| Project | Description |
-|---|---|
-| 🐾 WildlifeVision AI | AI-powered wildlife monitoring and animal detection |
-| 🔐 App Lock | Android application for protecting personal apps |
-| 🎬 StreamFlix | Modern video streaming web application |
-| 🌍 LinguaFlow | Multi-language translation application |
-| 🐍 Snake Game | Interactive browser-based snake game |
+**Web Development**
 
----
+<img src="https://skillicons.dev/icons?i=html,css,react,nodejs,tailwind" />
 
-## 📊 GitHub Statistics
+**Tools & Technologies**
 
-<p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=naveenchinnam982-spec&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=naveenchinnam982-spec&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
+<img src="https://skillicons.dev/icons?i=firebase,git,github,vscode,androidstudio" />
 
-<p align="center">
-  <img width="70%" src="https://streak-stats.demolab.com?user=naveenchinnam982-spec&theme=tokyonight&hide_border=true" />
-</p>
+</div>
 
 ---
 
-## 🏆 GitHub Achievements
+## 🚀 Featured Projects
 
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=naveenchinnam982-spec&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&row=1" />
-</p>
+<div align="center">
+
+<a href="https://animal001.netlify.app/">
+  <img src="https://img.shields.io/badge/WildlifeVision_AI-Explore_Project-166534?style=for-the-badge" />
+</a>
+
+<p>AI-powered wildlife monitoring and animal detection.</p>
+
+<a href="https://snakegame982.netlify.app/">
+  <img src="https://img.shields.io/badge/Snake_Game-Play_Now-2563EB?style=for-the-badge" />
+</a>
+
+<p>Interactive browser-based gaming project.</p>
+
+<a href="https://translatingweb.netlify.app/">
+  <img src="https://img.shields.io/badge/LinguaFlow-Explore_Project-7C3AED?style=for-the-badge" />
+</a>
+
+<p>Multi-language translation web application.</p>
+
+<a href="https://missyouyour.netlify.app/">
+  <img src="https://img.shields.io/badge/LoveVerse-Explore_Project-DB2777?style=for-the-badge" />
+</a>
+
+<p>Interactive personal web experience.</p>
+
+</div>
 
 ---
 
-## 📈 Contribution Activity
+## 📊 GitHub Analytics
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=naveenchinnam982-spec&theme=tokyo-night&hide_border=true" />
-</p>
+<div align="center">
+
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=naveenchinnam982-spec&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" />
+
+<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=naveenchinnam982-spec&layout=compact&theme=github_dark&hide_border=true" />
+
+<br/><br/>
+
+<img width="75%" src="https://streak-stats.demolab.com?user=naveenchinnam982-spec&theme=github-dark-blue&hide_border=true" />
+
+</div>
 
 ---
 
 ## 🌐 Connect With Me
 
-<p align="center">
+<div align="center">
+
+<p>
   <a href="https://github.com/naveenchinnam982-spec">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  <a href="https://www.linkedin.com/in/naveen-chinnam-6b6813425">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+    <img src="https://img.shields.io/badge/GitHub-Visit_Profile-18181B?style=for-the-badge&logo=github&logoColor=white" />
   </a>
 </p>
+
+<p>
+  <a href="https://www.linkedin.com/in/naveen-chinnam-6b6813425">
+    <img src="https://img.shields.io/badge/LinkedIn-View_Profile-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+</p>
+
+<p>
+  <a href="https://github.com/naveenchinnam982-spec?tab=repositories">
+    <img src="https://img.shields.io/badge/My_Repositories-Explore_Projects-334155?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</p>
+
+<br/>
+
+**Open to collaboration, innovative ideas and exciting projects.**
+
+</div>
 
 ---
 
-<h3 align="center">
-  💡 Code. Create. Innovate. Repeat. ❤️
-</h3>
+<div align="center">
 
-<p align="center">
-  Thanks for visiting my GitHub profile! ⭐
-</p>
+### CODE. CREATE. INNOVATE.
+
+*Building today. Innovating tomorrow.*
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:0369A1,100:0EA5E9&height=120&section=footer" />
+
+</div>
