@@ -1,12 +1,12 @@
 <div align="center">
 
-# Naveen Chinnam
+<h1 align="center"><strong>N A V E E N&nbsp; C H I N N A M</strong></h1>
 
 ### AI & Data Science Student · Software Developer · Project Builder
 
 I build practical software across **AI, web development, and Android** — from intelligent developer tools to privacy-focused mobile apps.
 
-[LinkedIn](https://www.linkedin.com/in/naveen-chinnam-6b6813425) · [Email](mailto:naveenchinnam982@gmail.com) · [All Repositories](https://github.com/naveenchinnam982-spec?tab=repositories)
+<a href="https://github.com/naveenchinnam982-spec?tab=repositories"><img src="https://img.shields.io/badge/EXPLORE_PROJECTS-161B22?style=for-the-badge&logo=github&logoColor=white" alt="Explore Projects" /></a>&nbsp; <a href="https://www.linkedin.com/in/naveen-chinnam-6b6813425"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>&nbsp; <a href="mailto:naveenchinnam982@gmail.com"><img src="https://img.shields.io/badge/CONTACT_ME-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Contact Me" /></a>
 
 </div>
 
