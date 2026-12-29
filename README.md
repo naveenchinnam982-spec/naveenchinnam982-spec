@@ -6,7 +6,7 @@
 
 I build practical software across **AI, web development, and Android** — from intelligent developer tools to privacy-focused mobile apps.
 
-[Portfolio](https://naveenchinnam982-spec.github.io) · [LinkedIn](https://www.linkedin.com/in/naveen-chinnam-6b6813425) · [Email](mailto:naveenchinnam982@gmail.com) · [All Repositories](https://github.com/naveenchinnam982-spec?tab=repositories)
+[LinkedIn](https://www.linkedin.com/in/naveen-chinnam-6b6813425) · [Email](mailto:naveenchinnam982@gmail.com) · [All Repositories](https://github.com/naveenchinnam982-spec?tab=repositories)
 
 </div>
 
@@ -84,7 +84,6 @@ I'm open to connecting with developers, collaborating on meaningful projects, an
 
 - **LinkedIn:** [naveen-chinnam-6b6813425](https://www.linkedin.com/in/naveen-chinnam-6b6813425)
 - **Email:** [naveenchinnam982@gmail.com](mailto:naveenchinnam982@gmail.com)
-- **Portfolio:** [View my portfolio](https://naveenchinnam982-spec.github.io)
 - **GitHub:** [@naveenchinnam982-spec](https://github.com/naveenchinnam982-spec)
 
 ---
