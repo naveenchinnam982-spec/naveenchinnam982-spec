@@ -1,12 +1,16 @@
 <div align="center">
 
-<h1 align="center"><strong>N A V E E N&nbsp; C H I N N A M</strong></h1>
+<img src="https://capsule-render.vercel.app/api?type=transparent&height=130&text=NAVEEN%20CHINNAM&fontSize=58&fontColor=00D9FF&fontAlignY=55&animation=twinkling&desc=AI%20%26%20DATA%20SCIENCE%20%20%E2%80%A2%20%20SOFTWARE%20DEVELOPER&descSize=17&descAlignY=88&descColor=BB86FC" width="100%" alt="Naveen Chinnam" />
 
-### AI & Data Science Student · Software Developer · Project Builder
+### Building AI, Web & Android Applications
 
 I build practical software across **AI, web development, and Android** — from intelligent developer tools to privacy-focused mobile apps.
 
-<a href="https://github.com/naveenchinnam982-spec?tab=repositories"><img src="https://img.shields.io/badge/EXPLORE_PROJECTS-161B22?style=for-the-badge&logo=github&logoColor=white" alt="Explore Projects" /></a>&nbsp; <a href="https://www.linkedin.com/in/naveen-chinnam-6b6813425"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>&nbsp; <a href="mailto:naveenchinnam982@gmail.com"><img src="https://img.shields.io/badge/CONTACT_ME-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Contact Me" /></a>
+<a href="https://github.com/naveenchinnam982-spec?tab=repositories"><img src="https://img.shields.io/badge/%E2%9C%A8%20EXPLORE%20ALL%20PROJECTS-7C3AED?style=for-the-badge&logo=github&logoColor=white" height="48" alt="Explore all projects" /></a>
+
+<a href="https://www.linkedin.com/in/naveen-chinnam-6b6813425"><img src="https://img.shields.io/badge/%F0%9F%92%BC%20CONNECT%20ON%20LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" height="48" alt="Connect on LinkedIn" /></a>
+
+<a href="mailto:naveenchinnam982@gmail.com"><img src="https://img.shields.io/badge/%F0%9F%93%A9%20CONTACT%20ME-EA4335?style=for-the-badge&logo=gmail&logoColor=white" height="48" alt="Contact me" /></a>
 
 </div>
 
