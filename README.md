@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050A12,45:063B59,100:00CFFF&height=230&section=header&text=NAVEEN%20CHINNAM&fontSize=68&fontFamily=Times%20New%20Roman&fontColor=FFFFFF&fontAlignY=42&desc=AI%20%26%20FULL-STACK%20DEVELOPER&descAlignY=68&descSize=18&animation=fadeIn" width="100%" alt="Naveen Chinnam banner"/>
+<img src="./assets/profile-banner.svg" width="100%" alt="NAVEEN CHINNAM — AI and Full-Stack Developer"/>
 
 <a href="https://readme-typing-svg.demolab.com">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=800&color=22D3EE&center=true&vCenter=true&width=760&lines=Building+AI-powered+applications;Turning+real-world+problems+into+software;Python+%7C+React+%7C+TypeScript+%7C+Kotlin;Learning%2C+building%2C+and+shipping+every+day" alt="Typing introduction"/>
@@ -8,10 +8,24 @@
 
 <br/>
 
-<a href="https://github.com/naveenchinnam982-spec?tab=repositories"><img src="https://img.shields.io/badge/%E2%9C%A8_EXPLORE_MY_PROJECTS-00D9FF?style=for-the-badge&logo=github&logoColor=07111F&labelColor=00D9FF" alt="Explore my projects"/></a>
-<a href="https://www.linkedin.com/in/naveen-chinnam-6b6813425"><img src="https://img.shields.io/badge/%F0%9F%92%BC_CONNECT_ON_LINKEDIN-2563EB?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn"/></a>
-<a href="https://github.com/naveenchinnam982-spec?tab=followers"><img src="https://img.shields.io/github/followers/naveenchinnam982-spec?label=FOLLOW&style=for-the-badge&logo=github&logoColor=white&color=7C3AED" alt="Follow on GitHub"/></a>
-<a href="mailto:naveenchinnam982@gmail.com"><img src="https://img.shields.io/badge/%E2%9C%89_HIRE_OR_CONTACT_ME-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Hire or contact me"/></a>
+<table align="center">
+<tr>
+<td align="center">
+<a href="https://github.com/naveenchinnam982-spec?tab=repositories"><img src="https://img.shields.io/badge/EXPLORE%20PROJECTS-00CFFF?style=for-the-badge&logo=github&logoColor=07111F" alt="Explore projects"/></a>
+</td>
+<td align="center">
+<a href="https://www.linkedin.com/in/naveen-chinnam-6b6813425"><img src="https://img.shields.io/badge/CONNECT%20ON%20LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn"/></a>
+</td>
+</tr>
+<tr>
+<td align="center">
+<a href="mailto:naveenchinnam982@gmail.com"><img src="https://img.shields.io/badge/CONTACT%20%2F%20HIRE-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Contact or hire"/></a>
+</td>
+<td align="center">
+<a href="https://github.com/naveenchinnam982-spec?tab=followers"><img src="https://img.shields.io/badge/FOLLOW%20ON%20GITHUB-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="Follow on GitHub"/></a>
+</td>
+</tr>
+</table>
 
 <img src="https://komarev.com/ghpvc/?username=naveenchinnam982-spec&style=for-the-badge&color=0891B2&label=PROFILE+VIEWS" alt="Profile views"/>
 
