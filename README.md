@@ -78,8 +78,7 @@ Hi, I'm **Naveen Chinnam**, an AI & Data Science student at **QIS College of Eng
 
 <div align="center">
 
-<a href="https://github.com/naveenchinnam982-spec?tab=repositories"><img src="https://img.shields.io/badge/🚀_BROWSE_ALL_54+_REPOSITORIES-00D9FF?style=for-the-badge&logo=github&logoColor=07111F" alt="Browse all repositories"/></a>
-<a href="https://naveenchinnam982.netlify.app"><img src="https://img.shields.io/badge/🌐_VISIT_MY_PORTFOLIO-8B5CF6?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visit portfolio"/></a>
+<a href="https://github.com/naveenchinnam982-spec?tab=repositories"><img src="https://img.shields.io/badge/🚀_BROWSE_ALL_REPOSITORIES-00D9FF?style=for-the-badge&logo=github&logoColor=07111F" alt="Browse all repositories"/></a>
 
 </div>
 
