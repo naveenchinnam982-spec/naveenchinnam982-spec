@@ -8,10 +8,10 @@
 
 <br/>
 
-<a href="https://github.com/naveenchinnam982-spec?tab=followers"><img src="https://img.shields.io/github/followers/naveenchinnam982-spec?label=FOLLOWERS&style=for-the-badge&logo=github&logoColor=white&color=0891B2" alt="GitHub followers"/></a>
-<a href="https://github.com/naveenchinnam982-spec?tab=repositories"><img src="https://img.shields.io/badge/REPOSITORIES-EXPLORE-0EA5E9?style=for-the-badge&logo=github&logoColor=white" alt="Explore repositories"/></a>
-<a href="https://www.linkedin.com/in/naveen-chinnam-6b6813425"><img src="https://img.shields.io/badge/LINKEDIN-CONNECT-2563EB?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="mailto:naveenchinnam982@gmail.com"><img src="https://img.shields.io/badge/EMAIL-CONTACT-0891B2?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+<a href="https://github.com/naveenchinnam982-spec?tab=repositories"><img src="https://img.shields.io/badge/%E2%9C%A8_EXPLORE_MY_PROJECTS-00D9FF?style=for-the-badge&logo=github&logoColor=07111F&labelColor=00D9FF" alt="Explore my projects"/></a>
+<a href="https://www.linkedin.com/in/naveen-chinnam-6b6813425"><img src="https://img.shields.io/badge/%F0%9F%92%BC_CONNECT_ON_LINKEDIN-2563EB?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn"/></a>
+<a href="https://github.com/naveenchinnam982-spec?tab=followers"><img src="https://img.shields.io/github/followers/naveenchinnam982-spec?label=FOLLOW&style=for-the-badge&logo=github&logoColor=white&color=7C3AED" alt="Follow on GitHub"/></a>
+<a href="mailto:naveenchinnam982@gmail.com"><img src="https://img.shields.io/badge/%E2%9C%89_HIRE_OR_CONTACT_ME-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Hire or contact me"/></a>
 
 <img src="https://komarev.com/ghpvc/?username=naveenchinnam982-spec&style=for-the-badge&color=0891B2&label=PROFILE+VIEWS" alt="Profile views"/>
 
@@ -77,9 +77,10 @@ Hi, I'm **Naveen Chinnam**, an AI & Data Science student at **QIS College of Eng
 </div>
 
 <div align="center">
-  <a href="https://github.com/naveenchinnam982-spec?tab=repositories">
-    <img src="https://img.shields.io/badge/VIEW_ALL_REPOSITORIES-00B8D9?style=for-the-badge&logo=github&logoColor=white" alt="View all repositories"/>
-  </a>
+
+<a href="https://github.com/naveenchinnam982-spec?tab=repositories"><img src="https://img.shields.io/badge/🚀_BROWSE_ALL_54+_REPOSITORIES-00D9FF?style=for-the-badge&logo=github&logoColor=07111F" alt="Browse all repositories"/></a>
+<a href="https://naveenchinnam982.netlify.app"><img src="https://img.shields.io/badge/🌐_VISIT_MY_PORTFOLIO-8B5CF6?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visit portfolio"/></a>
+
 </div>
 
 ---
@@ -91,9 +92,7 @@ Hi, I'm **Naveen Chinnam**, an AI & Data Science student at **QIS College of Eng
 <img width="49%" src="https://github-readme-stats.vercel.app/api?username=naveenchinnam982-spec&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true" alt="GitHub statistics"/>
 <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=naveenchinnam982-spec&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Most used languages"/>
 
-<img width="80%" src="https://github-readme-streak-stats.herokuapp.com/?user=naveenchinnam982-spec&theme=tokyonight&hide_border=true" alt="GitHub contribution streak"/>
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=naveenchinnam982-spec&bg_color=0d1117&color=22d3ee&line=0ea5e9&point=ffffff&area=true&hide_border=true" alt="GitHub contribution activity graph"/>
 
 </div>
 
