@@ -170,23 +170,17 @@ A private document and media storage application.
 
 <div align="center">
 
-<table>
-<tr>
-<td align="center">
-<a href="https://www.linkedin.com/in/naveen-chinnam-6b6813425"><img src="https://img.shields.io/badge/LINKEDIN-LET'S%20CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect with Naveen on LinkedIn"/></a>
-</td>
-</tr>
-<tr>
-<td align="center">
-<a href="mailto:naveenchinnam982@gmail.com"><img src="https://img.shields.io/badge/EMAIL-GET%20IN%20TOUCH-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Naveen Chinnam"/></a>
-</td>
-</tr>
-<tr>
-<td align="center">
-<a href="https://github.com/naveenchinnam982-spec"><img src="https://img.shields.io/badge/GITHUB-FOLLOW%20MY%20WORK-161B22?style=for-the-badge&logo=github&logoColor=white" alt="Follow Naveen on GitHub"/></a>
-</td>
-</tr>
-</table>
+<a href="https://www.linkedin.com/in/naveen-chinnam-6b6813425">
+  <img src="./assets/button-linkedin.svg" width="360" alt="Let's connect on LinkedIn"/>
+</a>
+
+<a href="mailto:naveenchinnam982@gmail.com">
+  <img src="./assets/button-email.svg" width="360" alt="Get in touch by email"/>
+</a>
+
+<a href="https://github.com/naveenchinnam982-spec">
+  <img src="./assets/button-github.svg" width="360" alt="Follow my work on GitHub"/>
+</a>
 
 <br/>
 
