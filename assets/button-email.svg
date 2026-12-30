@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="116" viewBox="0 0 520 116">
+<defs>
+ <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#E4473D"/><stop offset="1" stop-color="#07182b"/></linearGradient>
+ <linearGradient id="shine" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff" stop-opacity=".25"/><stop offset=".5" stop-color="#fff" stop-opacity=".02"/><stop offset="1" stop-color="#000" stop-opacity=".16"/></linearGradient>
+ <filter id="shadow" x="-20%" y="-40%" width="140%" height="190%"><feGaussianBlur in="SourceAlpha" stdDeviation="5"/><feOffset dy="4"/><feComponentTransfer><feFuncA type="linear" slope=".4"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect x="8" y="8" width="504" height="96" rx="18" fill="url(#g)" stroke="#E4473D" stroke-width="2" filter="url(#shadow)"/>
+<rect x="10" y="10" width="500" height="45" rx="15" fill="url(#shine)"/>
+<circle cx="64" cy="56" r="28" fill="#fff" fill-opacity=".13" stroke="#fff" stroke-opacity=".45"/>
+<text x="64" y="66" text-anchor="middle" font-family="Arial,sans-serif" font-size="29" font-weight="bold" fill="#fff">✉</text>
+<text x="108" y="52" font-family="Arial,sans-serif" font-size="25" font-weight="bold" letter-spacing="2" fill="#fff">GET IN TOUCH</text>
+<text x="108" y="79" font-family="Arial,sans-serif" font-size="14" letter-spacing="2" fill="#dbeafe">EMAIL ME DIRECTLY</text>
+<path d="M470 43l12 13-12 13" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity=".9"/>
+</svg>
