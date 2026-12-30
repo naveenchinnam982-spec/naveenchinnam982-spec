@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050A12,45:063B59,100:00CFFF&height=190&section=header&text=NAVEEN%20CHINNAM&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=AI%20%26%20FULL-STACK%20DEVELOPER&descAlignY=60&descSize=17&animation=fadeIn" width="100%" alt="Naveen Chinnam banner"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050A12,45:063B59,100:00CFFF&height=230&section=header&text=NAVEEN%20CHINNAM&fontSize=68&fontFamily=Times%20New%20Roman&fontColor=FFFFFF&fontAlignY=42&desc=AI%20%26%20FULL-STACK%20DEVELOPER&descAlignY=68&descSize=18&animation=fadeIn" width="100%" alt="Naveen Chinnam banner"/>
 
 <a href="https://readme-typing-svg.demolab.com">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=800&color=22D3EE&center=true&vCenter=true&width=760&lines=Building+AI-powered+applications;Turning+real-world+problems+into+software;Python+%7C+React+%7C+TypeScript+%7C+Kotlin;Learning%2C+building%2C+and+shipping+every+day" alt="Typing introduction"/>
