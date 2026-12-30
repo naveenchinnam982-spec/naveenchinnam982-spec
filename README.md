@@ -55,43 +55,89 @@ Hi, I'm **Naveen Chinnam**, an AI & Data Science student at **QIS College of Eng
 
 <div align="center">
 
-<a href="https://github.com/naveenchinnam982-spec/WildlifeVision-AI">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=naveenchinnam982-spec&repo=WildlifeVision-AI&theme=tokyonight&hide_border=true" alt="WildlifeVision AI repository"/>
-</a>
-<a href="https://github.com/naveenchinnam982-spec/CodeGuardian-AI">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=naveenchinnam982-spec&repo=CodeGuardian-AI&theme=tokyonight&hide_border=true" alt="CodeGuardian AI repository"/>
-</a>
-<a href="https://github.com/naveenchinnam982-spec/HealthContinuum-AI">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=naveenchinnam982-spec&repo=HealthContinuum-AI&theme=tokyonight&hide_border=true" alt="HealthContinuum AI repository"/>
-</a>
-<a href="https://github.com/naveenchinnam982-spec/Smart-App-Lock">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=naveenchinnam982-spec&repo=Smart-App-Lock&theme=tokyonight&hide_border=true" alt="Smart App Lock repository"/>
-</a>
-<a href="https://github.com/naveenchinnam982-spec/SmartClass-AI-Timetable-Reminder">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=naveenchinnam982-spec&repo=SmartClass-AI-Timetable-Reminder&theme=tokyonight&hide_border=true" alt="SmartClass repository"/>
-</a>
-<a href="https://github.com/naveenchinnam982-spec/personal-document-vault">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=naveenchinnam982-spec&repo=personal-document-vault&theme=tokyonight&hide_border=true" alt="Personal Document Vault repository"/>
-</a>
+<p><strong>SELECTED BUILDS · AI · WEB · ANDROID</strong></p>
 
-</div>
+<table>
+<tr>
+<td width="50%" valign="top">
 
-<div align="center">
+### 🦁 WildlifeVision AI
 
-<a href="https://github.com/naveenchinnam982-spec?tab=repositories"><img src="https://img.shields.io/badge/🚀_BROWSE_ALL_REPOSITORIES-00D9FF?style=for-the-badge&logo=github&logoColor=07111F" alt="Browse all repositories"/></a>
+AI-assisted wildlife monitoring and animal detection project.
+
+<a href="https://github.com/naveenchinnam982-spec/WildlifeVision-AI"><img src="https://img.shields.io/badge/VIEW_SOURCE-0EA5E9?style=for-the-badge&logo=github&logoColor=white" alt="View WildlifeVision AI source"/></a>
+<a href="https://animal001.netlify.app/"><img src="https://img.shields.io/badge/LIVE_DEMO-16A34A?style=for-the-badge&logo=googlechrome&logoColor=white" alt="WildlifeVision AI live demo"/></a>
+
+</td>
+<td width="50%" valign="top">
+
+### 🛡️ CodeGuardian AI
+
+A code analysis project focused on reviewing code and surfacing useful suggestions.
+
+<a href="https://github.com/naveenchinnam982-spec/CodeGuardian-AI"><img src="https://img.shields.io/badge/VIEW_SOURCE-0EA5E9?style=for-the-badge&logo=github&logoColor=white" alt="View CodeGuardian AI source"/></a>
+<a href="https://codefix982.netlify.app"><img src="https://img.shields.io/badge/LIVE_DEMO-16A34A?style=for-the-badge&logo=googlechrome&logoColor=white" alt="CodeGuardian AI live demo"/></a>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🩺 HealthContinuum AI
+
+A healthcare-focused prototype for organizing medical information and supporting review workflows.
+
+<a href="https://github.com/naveenchinnam982-spec/HealthContinuum-AI"><img src="https://img.shields.io/badge/VIEW_SOURCE-0EA5E9?style=for-the-badge&logo=github&logoColor=white" alt="View HealthContinuum AI source"/></a>
+
+</td>
+<td width="50%" valign="top">
+
+### 🔐 Smart App Lock
+
+An Android application focused on app privacy and access protection.
+
+<a href="https://github.com/naveenchinnam982-spec/Smart-App-Lock"><img src="https://img.shields.io/badge/VIEW_SOURCE-0EA5E9?style=for-the-badge&logo=github&logoColor=white" alt="View Smart App Lock source"/></a>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 📚 SmartClass AI
+
+A timetable and class reminder application with AI-assisted timetable extraction.
+
+<a href="https://github.com/naveenchinnam982-spec/SmartClass-AI-Timetable-Reminder"><img src="https://img.shields.io/badge/VIEW_SOURCE-0EA5E9?style=for-the-badge&logo=github&logoColor=white" alt="View SmartClass source"/></a>
+
+</td>
+<td width="50%" valign="top">
+
+### 🔒 Personal Document Vault
+
+A private document and media storage application.
+
+<a href="https://github.com/naveenchinnam982-spec/personal-document-vault"><img src="https://img.shields.io/badge/VIEW_SOURCE-0EA5E9?style=for-the-badge&logo=github&logoColor=white" alt="View Personal Document Vault source"/></a>
+
+</td>
+</tr>
+</table>
+
+<a href="https://github.com/naveenchinnam982-spec?tab=repositories"><img src="https://img.shields.io/badge/🚀_EXPLORE_ALL_MY_REPOSITORIES-00D9FF?style=for-the-badge&logo=github&logoColor=07111F" alt="Explore all repositories"/></a>
 
 </div>
 
 ---
 
-## 📊 GitHub Activity
+## 📊 GitHub at a Glance
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=naveenchinnam982-spec&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true" alt="GitHub statistics"/>
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=naveenchinnam982-spec&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Most used languages"/>
+<a href="https://github.com/naveenchinnam982-spec?tab=repositories"><img src="https://img.shields.io/badge/REPOSITORIES-BROWSE-0891B2?style=for-the-badge&logo=github&logoColor=white" alt="Browse repositories"/></a>
+<a href="https://github.com/naveenchinnam982-spec?tab=followers"><img src="https://img.shields.io/badge/COMMUNITY-FOLLOW-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="Follow on GitHub"/></a>
+<a href="https://github.com/naveenchinnam982-spec/issues"><img src="https://img.shields.io/badge/ISSUES-EXPLORE-2563EB?style=for-the-badge&logo=github&logoColor=white" alt="Explore issues"/></a>
+<a href="https://github.com/naveenchinnam982-spec?tab=stars"><img src="https://img.shields.io/badge/STARS-EXPLORE-F59E0B?style=for-the-badge&logo=github&logoColor=white" alt="Explore starred repositories"/></a>
 
-
+**I focus on building, documenting, testing, and improving real projects.**
 
 </div>
 
@@ -99,11 +145,10 @@ Hi, I'm **Naveen Chinnam**, an AI & Data Science student at **QIS College of Eng
 
 ## 🏆 Developer Highlights
 
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=naveenchinnam982-spec&theme=algolia&no-frame=true&no-bg=true&row=1&column=6" width="100%" alt="GitHub profile trophies"/>
-
-</div>
+- **AI & Data Science:** Applied AI, computer vision, and practical automation projects.
+- **Full-stack development:** Frontend interfaces, backend APIs, and database integration.
+- **Android development:** Native mobile applications and privacy-focused features.
+- **Engineering practice:** Version control, documentation, debugging, and continuous learning.
 
 ---
 
