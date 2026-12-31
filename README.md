@@ -149,32 +149,6 @@ A private document and media storage application.
 
 ---
 
-## 🐍 Contribution Activity
-
-<div align="center">
-
-<table width="100%" cellpadding="0" cellspacing="0" border="0">
-<tr>
-<td align="center" bgcolor="#0D1117" style="border:1px solid #263445; border-radius:14px; padding:24px 18px;">
-
-<strong><font color="#E6EDF3">CODE. CREATE. CONTRIBUTE.</font></strong>
-<br/>
-<sub><font color="#8B949E">A visual journey through my GitHub contributions</font></sub>
-<br/><br/>
-
-<a href="https://github.com/naveenchinnam982-spec">
-  <img src="https://raw.githubusercontent.com/naveenchinnam982-spec/naveenchinnam982-spec/main/assets/premium-contribution-snake.svg" width="100%" alt="Premium animated emerald snake over my live GitHub contribution graph"/>
-</a>
-
-<br/>
-<sub><font color="#8B949E">Automatically regenerated every 12 hours · Follow the commits, one square at a time.</font></sub>
-
-</td>
-</tr>
-</table>
-
-</div>
-
 ---
 
 ## 🏆 Developer Highlights
