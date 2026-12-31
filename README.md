@@ -163,7 +163,7 @@ A private document and media storage application.
 <br/><br/>
 
 <a href="https://github.com/naveenchinnam982-spec">
-  <img src="https://raw.githubusercontent.com/naveenchinnam982-spec/naveenchinnam982-spec/output/premium-contribution-snake.svg" width="100%" alt="Animated contribution snake moving across my GitHub contribution graph in dark theme"/>
+  <img src="https://raw.githubusercontent.com/naveenchinnam982-spec/naveenchinnam982-spec/output/premium-contribution-snake.svg" width="100%" alt="Premium animated emerald snake over my live GitHub contribution graph"/>
 </a>
 
 <br/>
