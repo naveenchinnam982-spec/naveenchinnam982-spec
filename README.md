@@ -149,6 +149,20 @@ A private document and media storage application.
 
 ---
 
+## 🐍 Animated Contribution Journey
+
+<div align="center">
+
+<a href="https://github.com/naveenchinnam982-spec">
+  <img src="https://raw.githubusercontent.com/naveenchinnam982-spec/naveenchinnam982-spec/output/github-contribution-grid-snake.gif" width="100%" alt="Animated GitHub contribution snake"/>
+</a>
+
+<sub>A live animation generated from my GitHub contribution graph and refreshed automatically.</sub>
+
+</div>
+
+---
+
 ## 🏆 Developer Highlights
 
 - **AI & Data Science:** Applied AI, computer vision, and practical automation projects.
